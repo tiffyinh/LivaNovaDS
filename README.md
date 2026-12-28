@@ -107,3 +107,7 @@ Conclusions from the model matched those found through EDA.
 - Consult, CEC and account fields may not reflect the exact state at opportunity creation.
 - The model does not establish causality or explain why conversion changed.
 - The linear year effect may not remain valid beyond the observed period.
+
+## AI Disclosure
+
+AI coding agents within VS Code and Claude assisted with writing and organizing preprocessing, visualization, and modeling code. Utilized for editing and drafting written text.
