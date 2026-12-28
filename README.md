@@ -14,7 +14,7 @@
 - Consult history was the strongest category-level association: opportunities with a consult converted at 74.4%, compared with 57.3% without a consult.
 - First opportunities converted at 59.0%. Conversion was 75.82% for implant number 2, 75.84% for number 3, 77.54% for number 4, and 76.06% for number 5.
 - Age and PIQ showed little difference. PIQ conversion was 67.51% without PIQ and 67.28% with PIQ.
-- CEC conversion was 67.79% for CEC 1 and 66.99% for CEC 0.
+- CEC conversion was 67.79% for CEC = 1 and 66.99% for CEC = 0.
 - Regional average conversion was similar overall, but the Southeast and West Coast showed increasing conversion over time while most named regions declined.
 
 | Region | 2020 conversion | 2025 conversion |
